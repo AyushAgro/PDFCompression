@@ -85,7 +85,6 @@ jspm_packages/
 
 # Gatsby files
 .cache/
-public
 
 # Storybook build outputs
 .out
@@ -104,11 +103,6 @@ temp/
 # Deployment files (keep deployment folder but ignore build artifacts)
 deployment/assets/*.js.map
 deployment/assets/*.css.map
-
-# Test files
-*.test.js
-*.spec.js
-tests/
 
 # Backup files
 *.backup
