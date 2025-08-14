@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://editablefile.com/sitemap.xml
+
+# Allow all PDF tools
+Allow: /compress
+Allow: /merge
+Allow: /edit
+Allow: /analyze
+Allow: /convert
+
+# Allow assets
+Allow: /assets/
+
+# Crawl delay (optional)
+Crawl-delay: 1
